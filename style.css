@@ -1,0 +1,84 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fff0f3; /* Rosa bem claro */
+    color: #590d22; /* Vinho suave para contraste */
+    display: flex;
+    flex-direction: column;
+    min-height: 100-vh;
+    align-items: center;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #ff85a1; /* Rosa vibrante */
+    color: white;
+    width: 100%;
+    padding: 3rem 1rem;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Conteúdo Principal */
+.container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(255, 133, 161, 0.2);
+    max-width: 500px;
+    text-align: center;
+    border-top: 5px solid #ff4d6d;
+}
+
+.card h2 {
+    color: #ff4d6d;
+    margin-bottom: 1.5rem;
+}
+
+.card p {
+    line-height: 1.6;
+    margin-bottom: 1.2rem;
+    font-size: 1.1rem;
+}
+
+/* Botão */
+.btn {
+    display: inline-block;
+    background-color: #ff4d6d;
+    color: white;
+    padding: 0.8rem 1.5rem;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #c9184a;
+}
+
+/* Rodapé */
+footer {
+    padding: 1.5rem;
+    font-size: 0.9rem;
+    color: #ff758f;
+}
